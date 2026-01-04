@@ -1,0 +1,1293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <title>Australian Concept Infertility Medical Center | IVF Specialists Karachi</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        /* ====== BASE STYLES ====== */
+        :root {
+            --primary: #1a6db3;
+            --primary-light: #e8f2fc;
+            --secondary: #2ecc71;
+            --accent: #ff7a45;
+            --dark: #2c3e50;
+            --light: #f8f9fa;
+            --gray: #6c757d;
+            --shadow: 0 5px 15px rgba(0,0,0,0.08);
+            --transition: all 0.3s ease;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html, body {
+            overflow-x: hidden;
+            width: 100%;
+            position: relative;
+            font-size: 16px;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.6;
+            color: var(--dark);
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        img, video {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+        
+        /* ====== HEADER ====== */
+        header {
+            background: white;
+            box-shadow: var(--shadow);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+        
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px 20px;
+            height: 70px;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .logo-icon {
+            color: var(--primary);
+            font-size: 26px;
+        }
+        
+        .logo-text h1 {
+            font-size: 20px;
+            color: var(--primary);
+            line-height: 1.2;
+        }
+        
+        .logo-text span {
+            font-size: 11px;
+            color: var(--gray);
+            font-weight: 400;
+            display: block;
+        }
+        
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 25px;
+        }
+        
+        .nav-links a {
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 500;
+            transition: var(--transition);
+            position: relative;
+            font-size: 16px;
+        }
+        
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+        
+        .nav-links a:after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            background: var(--primary);
+            bottom: -5px;
+            left: 0;
+            transition: var(--transition);
+        }
+        
+        .nav-links a:hover:after {
+            width: 100%;
+        }
+        
+        .cta-button {
+            background: var(--secondary);
+            color: white;
+            border: none;
+            padding: 10px 24px;
+            border-radius: 30px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 15px;
+            min-height: 44px;
+            min-width: 44px;
+        }
+        
+        .cta-button:hover {
+            background: #25a25a;
+            transform: translateY(-3px);
+            box-shadow: 0 7px 15px rgba(46, 204, 113, 0.3);
+        }
+        
+        .mobile-menu-btn {
+            display: none;
+            font-size: 24px;
+            cursor: pointer;
+            color: var(--dark);
+            background: none;
+            border: none;
+            min-height: 44px;
+            min-width: 44px;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        /* ====== HERO SECTION ====== */
+        .hero {
+            background: linear-gradient(rgba(255, 255, 255, 0.95), rgba(255, 255, 255, 0.95)), 
+                        url('https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            padding: 150px 0 80px;
+            text-align: center;
+            margin-top: 70px;
+        }
+        
+        .hero h1 {
+            font-size: 2.8rem;
+            color: var(--dark);
+            margin-bottom: 20px;
+            line-height: 1.2;
+            font-family: 'Montserrat', sans-serif;
+        }
+        
+        .hero h1 span {
+            color: var(--primary);
+            display: block;
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            color: var(--gray);
+            max-width: 700px;
+            margin: 0 auto 40px;
+            padding: 0 20px;
+        }
+        
+        .hero-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            padding: 0 20px;
+        }
+        
+        .btn-primary, .btn-secondary {
+            padding: 14px 30px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            transition: var(--transition);
+            font-size: 16px;
+            min-height: 50px;
+            min-width: 44px;
+            justify-content: center;
+        }
+        
+        .btn-primary {
+            background: var(--primary);
+            color: white;
+        }
+        
+        .btn-primary:hover {
+            background: #155a93;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(26, 109, 179, 0.2);
+            color: white;
+        }
+        
+        .btn-secondary {
+            background: white;
+            color: var(--primary);
+            border: 2px solid var(--primary);
+        }
+        
+        .btn-secondary:hover {
+            background: var(--primary-light);
+            transform: translateY(-3px);
+            color: var(--primary);
+        }
+        
+        /* ====== TRUST BADGES ====== */
+        .trust-badges {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            margin-top: 60px;
+            flex-wrap: wrap;
+            padding: 0 20px;
+        }
+        
+        .badge {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 15px 20px;
+            background: white;
+            border-radius: 12px;
+            box-shadow: var(--shadow);
+            min-width: 200px;
+        }
+        
+        .badge i {
+            color: var(--secondary);
+            font-size: 26px;
+        }
+        
+        .badge h4 {
+            font-size: 18px;
+            margin-bottom: 5px;
+        }
+        
+        .badge p {
+            font-size: 14px;
+            color: var(--gray);
+        }
+        
+        /* ====== FEATURES SECTION ====== */
+        .features {
+            padding: 80px 0;
+            background: var(--light);
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+            padding: 0 20px;
+        }
+        
+        .section-title h2 {
+            font-size: 2.3rem;
+            color: var(--dark);
+            margin-bottom: 15px;
+            font-family: 'Montserrat', sans-serif;
+        }
+        
+        .section-title p {
+            color: var(--gray);
+            max-width: 700px;
+            margin: 0 auto;
+            font-size: 1.1rem;
+        }
+        
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 25px;
+            padding: 0 20px;
+        }
+        
+        .feature-card {
+            background: white;
+            border-radius: 15px;
+            padding: 35px 25px;
+            text-align: center;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        }
+        
+        .feature-icon {
+            width: 70px;
+            height: 70px;
+            background: var(--primary-light);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 25px;
+        }
+        
+        .feature-icon i {
+            font-size: 30px;
+            color: var(--primary);
+        }
+        
+        .feature-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+            color: var(--dark);
+        }
+        
+        .feature-card p {
+            color: var(--gray);
+            line-height: 1.6;
+        }
+        
+        /* ====== WHY CHOOSE US ====== */
+        .why-us {
+            padding: 80px 0;
+        }
+        
+        .why-content {
+            display: flex;
+            align-items: center;
+            gap: 60px;
+            padding: 0 20px;
+        }
+        
+        .why-text {
+            flex: 1;
+        }
+        
+        .why-text h2 {
+            font-size: 2.3rem;
+            margin-bottom: 25px;
+            color: var(--dark);
+            font-family: 'Montserrat', sans-serif;
+        }
+        
+        .why-text > p {
+            color: var(--gray);
+            margin-bottom: 30px;
+            font-size: 1.1rem;
+        }
+        
+        .why-points {
+            margin-top: 30px;
+        }
+        
+        .point {
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+            margin-bottom: 25px;
+        }
+        
+        .point-icon {
+            width: 50px;
+            height: 50px;
+            background: var(--primary-light);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+        
+        .point-icon i {
+            color: var(--primary);
+            font-size: 22px;
+        }
+        
+        .point-text h4 {
+            margin-bottom: 5px;
+            color: var(--dark);
+            font-size: 18px;
+        }
+        
+        .point-text p {
+            color: var(--gray);
+            font-size: 15px;
+        }
+        
+        .why-image {
+            flex: 1;
+        }
+        
+        .why-image img {
+            width: 100%;
+            border-radius: 15px;
+            box-shadow: var(--shadow);
+        }
+        
+        /* ====== SERVICES ====== */
+        .services {
+            padding: 80px 0;
+            background: var(--light);
+        }
+        
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            padding: 0 20px;
+        }
+        
+        .service-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+        
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        }
+        
+        .service-icon {
+            background: var(--primary-light);
+            padding: 30px;
+            text-align: center;
+        }
+        
+        .service-icon i {
+            font-size: 48px;
+            color: var(--primary);
+        }
+        
+        .service-content {
+            padding: 25px;
+        }
+        
+        .service-content h3 {
+            font-size: 1.3rem;
+            margin-bottom: 12px;
+            color: var(--dark);
+        }
+        
+        .service-content p {
+            color: var(--gray);
+            line-height: 1.6;
+        }
+        
+        /* ====== CTA SECTION ====== */
+        .cta-section {
+            background: linear-gradient(to right, var(--primary), #2a7dc3);
+            color: white;
+            padding: 70px 0;
+            text-align: center;
+        }
+        
+        .cta-section h2 {
+            font-size: 2.3rem;
+            margin-bottom: 20px;
+            font-family: 'Montserrat', sans-serif;
+            padding: 0 20px;
+        }
+        
+        .cta-section p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto 40px;
+            opacity: 0.9;
+            padding: 0 20px;
+        }
+        
+        .cta-section .btn-primary {
+            background: white;
+            color: var(--primary);
+            margin-right: 15px;
+            margin-bottom: 15px;
+        }
+        
+        .cta-section .btn-secondary {
+            background: transparent;
+            border: 2px solid white;
+            color: white;
+            margin-bottom: 15px;
+        }
+        
+        /* ====== FOOTER ====== */
+        footer {
+            background: var(--dark);
+            color: white;
+            padding: 60px 0 25px;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 40px;
+            margin-bottom: 40px;
+            padding: 0 20px;
+        }
+        
+        .footer-column h3 {
+            font-size: 1.2rem;
+            margin-bottom: 25px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+        
+        .footer-column h3:after {
+            content: '';
+            position: absolute;
+            width: 50px;
+            height: 3px;
+            background: var(--secondary);
+            bottom: 0;
+            left: 0;
+        }
+        
+        .footer-links {
+            list-style: none;
+        }
+        
+        .footer-links li {
+            margin-bottom: 12px;
+        }
+        
+        .footer-links a {
+            color: #bbb;
+            text-decoration: none;
+            transition: var(--transition);
+            font-size: 15px;
+        }
+        
+        .footer-links a:hover {
+            color: white;
+            padding-left: 5px;
+        }
+        
+        .contact-info {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            margin-bottom: 15px;
+            color: #bbb;
+            font-size: 15px;
+        }
+        
+        .contact-info i {
+            margin-top: 3px;
+            color: var(--secondary);
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid #444;
+            color: #aaa;
+            font-size: 14px;
+            padding: 20px 20px 0;
+        }
+        
+        /* ====== MOBILE MENU ====== */
+        .mobile-menu {
+            position: fixed;
+            top: 70px;
+            left: 0;
+            width: 100%;
+            background: white;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            padding: 20px;
+            transform: translateY(-100%);
+            opacity: 0;
+            transition: var(--transition);
+            z-index: 999;
+            display: none;
+        }
+        
+        .mobile-menu.active {
+            transform: translateY(0);
+            opacity: 1;
+        }
+        
+        .mobile-links {
+            list-style: none;
+        }
+        
+        .mobile-links li {
+            margin-bottom: 0;
+        }
+        
+        .mobile-links a {
+            text-decoration: none;
+            color: var(--dark);
+            font-size: 18px;
+            font-weight: 500;
+            display: block;
+            padding: 15px 0;
+            border-bottom: 1px solid #eee;
+            min-height: 44px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .mobile-cta {
+            margin-top: 20px;
+        }
+        
+        /* ====== RESPONSIVE DESIGN ====== */
+        
+        /* Tablet (768px - 1024px) */
+        @media (max-width: 1024px) {
+            .features-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .services-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .footer-content {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 30px;
+            }
+            
+            .why-content {
+                gap: 40px;
+            }
+        }
+        
+        /* Mobile (up to 767px) */
+        @media (max-width: 767px) {
+            html {
+                font-size: 15px;
+            }
+            
+            .nav-container {
+                padding: 10px 15px;
+            }
+            
+            .nav-links, .cta-button.desktop {
+                display: none;
+            }
+            
+            .mobile-menu-btn {
+                display: flex;
+            }
+            
+            .mobile-menu {
+                display: block;
+            }
+            
+            .logo-text h1 {
+                font-size: 18px;
+            }
+            
+            .hero {
+                padding: 120px 0 60px;
+                margin-top: 70px;
+            }
+            
+            .hero h1 {
+                font-size: 1.8rem;
+                padding: 0 15px;
+            }
+            
+            .hero p {
+                font-size: 1.05rem;
+                padding: 0 15px;
+            }
+            
+            .hero-buttons {
+                flex-direction: column;
+                gap: 15px;
+                padding: 0 15px;
+            }
+            
+            .btn-primary, .btn-secondary {
+                width: 100%;
+                max-width: 300px;
+                margin: 0 auto;
+                padding: 14px 20px;
+            }
+            
+            .trust-badges {
+                flex-direction: column;
+                gap: 15px;
+                padding: 0 15px;
+                margin-top: 40px;
+            }
+            
+            .badge {
+                width: 100%;
+                max-width: 300px;
+                margin: 0 auto;
+                justify-content: flex-start;
+            }
+            
+            .section-title h2 {
+                font-size: 1.8rem;
+            }
+            
+            .features {
+                padding: 60px 0;
+            }
+            
+            .features-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+                padding: 0 15px;
+            }
+            
+            .feature-card {
+                padding: 30px 20px;
+            }
+            
+            .why-us {
+                padding: 60px 0;
+            }
+            
+            .why-content {
+                flex-direction: column;
+                padding: 0 15px;
+                gap: 30px;
+            }
+            
+            .why-text h2 {
+                font-size: 1.8rem;
+            }
+            
+            .why-image {
+                width: 100%;
+                order: -1;
+            }
+            
+            .services {
+                padding: 60px 0;
+            }
+            
+            .services-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+                padding: 0 15px;
+            }
+            
+            .cta-section {
+                padding: 50px 0;
+            }
+            
+            .cta-section h2 {
+                font-size: 1.8rem;
+            }
+            
+            .cta-section p {
+                font-size: 1.1rem;
+            }
+            
+            .footer-content {
+                grid-template-columns: 1fr;
+                gap: 30px;
+                padding: 0 15px;
+            }
+            
+            .copyright {
+                padding: 20px 15px 0;
+            }
+        }
+        
+        /* Small Mobile (up to 480px) */
+        @media (max-width: 480px) {
+            .hero h1 {
+                font-size: 1.6rem;
+            }
+            
+            .hero p {
+                font-size: 1rem;
+            }
+            
+            .section-title h2 {
+                font-size: 1.6rem;
+            }
+            
+            .why-text h2 {
+                font-size: 1.6rem;
+            }
+            
+            .cta-section h2 {
+                font-size: 1.6rem;
+            }
+            
+            .cta-section .btn-primary,
+            .cta-section .btn-secondary {
+                width: 100%;
+                margin-right: 0;
+                margin-bottom: 15px;
+            }
+            
+            .badge {
+                min-width: auto;
+                padding: 15px;
+            }
+        }
+        
+        /* Fix for iOS Safari */
+        @supports (-webkit-touch-callout: none) {
+            .hero {
+                background-attachment: scroll;
+            }
+        }
+        
+        /* Print Styles */
+        @media print {
+            .cta-button, .mobile-menu-btn, .hero-buttons {
+                display: none !important;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container nav-container">
+            <div class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-stethoscope"></i>
+                </div>
+                <div class="logo-text">
+                    <h1>Australian Concept</h1>
+                    <span>Infertility Medical Center • Since 1998</span>
+                </div>
+            </div>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <nav class="desktop-nav">
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#why-us">Why Choose Us</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <button class="cta-button desktop" onclick="scrollToContact()">
+                <i class="fas fa-calendar-check"></i> Book Consultation
+            </button>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobileMenu">
+            <ul class="mobile-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#why-us">Why Choose Us</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="mobile-cta">
+                <button class="cta-button" onclick="scrollToContact()" style="width: 100%;">
+                    <i class="fas fa-calendar-check"></i> Book Consultation
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <h1>Your Journey to Parenthood, <span>Guided with Australian Excellence & Care</span></h1>
+            <p>Since 1998, Pakistan's most trusted name in advanced fertility treatments with compassionate support, state-of-the-art technology, and a success rate that brings hope to families.</p>
+            
+            <div class="hero-buttons">
+                <a href="#contact" class="btn-primary">
+                    <i class="fas fa-phone-alt"></i> Book Free Consultation
+                </a>
+                <a href="#services" class="btn-secondary">
+                    <i class="fas fa-list-ul"></i> View Our Treatments
+                </a>
+            </div>
+            
+            <div class="trust-badges">
+                <div class="badge">
+                    <i class="fas fa-award"></i>
+                    <div>
+                        <h4>25+ Years</h4>
+                        <p>Of Experience</p>
+                    </div>
+                </div>
+                <div class="badge">
+                    <i class="fas fa-handshake"></i>
+                    <div>
+                        <h4>Australian</h4>
+                        <p>Collaboration</p>
+                    </div>
+                </div>
+                <div class="badge">
+                    <i class="fas fa-star"></i>
+                    <div>
+                        <h4>4.7/5 Rating</h4>
+                        <p>Patient Satisfaction</p>
+                    </div>
+                </div>
+                <div class="badge">
+                    <i class="fas fa-user-md"></i>
+                    <div>
+                        <h4>Expert</h4>
+                        <p>Fertility Specialists</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section class="features" id="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>Comprehensive Fertility Care</h2>
+                <p>We provide a complete range of advanced fertility treatments with personalized care plans for every patient.</p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-dna"></i>
+                    </div>
+                    <h3>Advanced IVF Technology</h3>
+                    <p>State-of-the-art embryology labs with Australian-standard equipment for highest success rates.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-user-md"></i>
+                    </div>
+                    <h3>Expert Fertility Specialists</h3>
+                    <p>Led by Dr. Sajjad & a team of experienced reproductive endocrinologists and embryologists.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Compassionate Support</h3>
+                    <p>Your emotional well-being is our priority with dedicated counseling throughout your journey.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-hand-holding-usd"></i>
+                    </div>
+                    <h3>Transparent Process</h3>
+                    <p>Clear explanations, no hidden costs, and flexible payment plans tailored to your needs.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why-us" id="why-us">
+        <div class="container">
+            <div class="why-content">
+                <div class="why-text">
+                    <h2>Why Choose Australian Concept?</h2>
+                    <p>Established in 1998 with Australian technical collaboration, we have been at the forefront of fertility treatment in Pakistan for over two decades.</p>
+                    
+                    <div class="why-points">
+                        <div class="point">
+                            <div class="point-icon">
+                                <i class="fas fa-calendar-check"></i>
+                            </div>
+                            <div class="point-text">
+                                <h4>Established in 1998</h4>
+                                <p>Formally inaugurated by H.E. Mr. Geoffrey C. Allen, the then Australian High Commissioner of Pakistan.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="point">
+                            <div class="point-icon">
+                                <i class="fas fa-universal-access"></i>
+                            </div>
+                            <div class="point-text">
+                                <h4>Fully Accessible Facility</h4>
+                                <p>Wheelchair accessible entrance, parking, restrooms, and seating for everyone's comfort.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="point">
+                            <div class="point-icon">
+                                <i class="fas fa-restroom"></i>
+                            </div>
+                            <div class="point-text">
+                                <h4>Gender-Neutral Facilities</h4>
+                                <p>Inclusive environment with gender-neutral restrooms for all patients.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="point">
+                            <div class="point-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="point-text">
+                                <h4>Extended Working Hours</h4>
+                                <p>Open 6 days a week from 8 AM to 5 PM, and Sundays 9 AM to 3 PM for your convenience.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="why-image">
+                    <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                         alt="Modern Medical Facility at Australian Concept Infertility Center">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Fertility Treatments</h2>
+                <p>We offer a comprehensive range of advanced fertility services tailored to your specific needs.</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-microscope"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>In Vitro Fertilization (IVF)</h3>
+                        <p>Advanced laboratory techniques for fertilization outside the body with highest success rates.</p>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-syringe"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>Intrauterine Insemination (IUI)</h3>
+                        <p>Less invasive procedure with carefully prepared sperm placed directly in the uterus.</p>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-vial"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>Fertility Diagnostics</h3>
+                        <p>Comprehensive testing including hormonal assessments, ultrasound, and semen analysis.</p>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-male"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>Male Infertility Treatments</h3>
+                        <p>Specialized treatments for male factor infertility including surgical sperm retrieval.</p>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-egg"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>Embryo Freezing & Storage</h3>
+                        <p>State-of-the-art cryopreservation facilities for embryos, eggs, and sperm.</p>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-user-friends"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>Fertility Counseling</h3>
+                        <p>Emotional and psychological support throughout your fertility journey.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section" id="contact">
+        <div class="container">
+            <h2>Ready to Begin Your Journey?</h2>
+            <p>Take the first step towards parenthood. Book your free consultation with our fertility specialists today. We're here to answer all your questions and create a personalized treatment plan for you.</p>
+            
+            <a href="tel:+923001234567" class="btn-primary">
+                <i class="fas fa-phone-alt"></i> Call Now: +92 300 1234567
+            </a>
+            
+            <a href="https://wa.me/923001234567" class="btn-secondary">
+                <i class="fab fa-whatsapp"></i> WhatsApp Consultation
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Australian Concept</h3>
+                    <p>Since 1998, we have been providing advanced fertility treatments with Australian technical excellence and compassionate care in Karachi, Pakistan.</p>
+                    <div class="contact-info">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Karachi, Pakistan</span>
+                    </div>
+                    <div class="contact-info">
+                        <i class="fas fa-clock"></i>
+                        <span>Mon-Sat: 8AM-5PM | Sun: 9AM-3PM</span>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#services">Our Services</a></li>
+                        <li><a href="#why-us">Why Choose Us</a></li>
+                        <li><a href="#contact">Book Consultation</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Our Services</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">IVF Treatment</a></li>
+                        <li><a href="#">IUI Treatment</a></li>
+                        <li><a href="#">Fertility Testing</a></li>
+                        <li><a href="#">Male Infertility</a></li>
+                        <li><a href="#">Embryo Freezing</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Contact Us</h3>
+                    <div class="contact-info">
+                        <i class="fas fa-phone-alt"></i>
+                        <span>+92 300 1234567</span>
+                    </div>
+                    <div class="contact-info">
+                        <i class="fas fa-envelope"></i>
+                        <span>info@australianconcept.com</span>
+                    </div>
+                    <div class="contact-info">
+                        <i class="fas fa-globe"></i>
+                        <span>www.australianconcept.com</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 Australian Concept Infertility Medical Center. All rights reserved. | Established 1998</p>
+                <p style="margin-top: 10px; font-size: 0.9rem;">Formally inaugurated by H.E. Mr. Geoffrey C. Allen, Australian High Commissioner</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        const mobileLinks = document.querySelectorAll('.mobile-links a');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('active');
+            const icon = mobileMenuBtn.querySelector('i');
+            if (mobileMenu.classList.contains('active')) {
+                icon.classList.remove('fa-bars');
+                icon.classList.add('fa-times');
+            } else {
+                icon.classList.remove('fa-times');
+                icon.classList.add('fa-bars');
+            }
+        });
+        
+        // Close mobile menu when clicking a link
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.remove('active');
+                const icon = mobileMenuBtn.querySelector('i');
+                icon.classList.remove('fa-times');
+                icon.classList.add('fa-bars');
+            });
+        });
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if(targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if(targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 70,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Scroll to contact section
+        function scrollToContact() {
+            const contactSection = document.getElementById('contact');
+            window.scrollTo({
+                top: contactSection.offsetTop - 70,
+                behavior: 'smooth'
+            });
+            
+            // Close mobile menu if open
+            mobileMenu.classList.remove('active');
+            const icon = mobileMenuBtn.querySelector('i');
+            icon.classList.remove('fa-times');
+            icon.classList.add('fa-bars');
+        }
+        
+        // Header shadow on scroll
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if(window.scrollY > 50) {
+                header.style.boxShadow = '0 5px 20px rgba(0,0,0,0.1)';
+            } else {
+                header.style.boxShadow = '0 5px 15px rgba(0,0,0,0.08)';
+            }
+        });
+        
+        // Close menu on clicking outside
+        document.addEventListener('click', (e) => {
+            if (!mobileMenu.contains(e.target) && !mobileMenuBtn.contains(e.target)) {
+                mobileMenu.classList.remove('active');
+                const icon = mobileMenuBtn.querySelector('i');
+                icon.classList.remove('fa-times');
+                icon.classList.add('fa-bars');
+            }
+        });
+        
+        // Initialize
+        document.addEventListener('DOMContentLoaded', () => {
+            console.log('Australian Concept website loaded successfully');
+        });
+    </script>
+</body>
+</html>
